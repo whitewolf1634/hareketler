@@ -1,0 +1,135 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: 0;
+}
+
+  .form-kapsayici {
+      background: white;
+     width: 100%;
+      margin: auto;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+
+  margin-bottom: 20px !important
+    }
+
+    .form-grup {
+      margin-bottom: 20px;
+    }
+
+    .form-grup label {
+      display: block;
+      font-weight: 600;
+      margin-bottom: 6px;
+      color: #333;
+    }
+
+    .form-grup input[type="text"],
+    .form-grup input[type="tel"],
+    .form-grup input[type="date"],
+    .form-grup select,
+    .form-grup textarea {
+      width: 100%;
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 15px;
+    }
+
+    .form-grup textarea {
+      resize: vertical;
+      height: 80px;
+    }
+
+    .form-iki-kolon {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+
+    .checkbox-grup {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 15px;
+    }
+
+    .checkbox-grup input {
+      transform: scale(1.2);
+    }
+
+    .form-grup .tarih-etiket {
+      font-size: 13px;
+      font-weight: normal;
+      color: #555;
+    }
+
+    .form-gonder {
+      text-align: center;
+    }
+
+    .form-gonder button {
+      padding: 12px 30px;
+      background-color: #113F67;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: background-color 0.3s;
+    }
+
+    .form-gonder button:hover {
+      background-color: #0b2d4a;
+    }
+
+    @media (max-width: 768px) {
+      .form-iki-kolon {
+        grid-template-columns: 1fr;
+      }
+    }
+
+
+    .belge_alan{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  flex-direction: column;
+    gap: 2em;
+}
+
+.belge_alan_icerik{
+       width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: justify;
+flex-wrap: wrap;
+    gap: 2em;
+
+}
+
+.card_akitif_pasif{
+width: 100%;
+border: solid 1px #ececec;
+display: flex;
+border-radius: 0.3rem;
+justify-content: center;
+flex-direction: column;
+}
+.belge_alan_icerik .card{
+    width: 18rem;
+    height:auto;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+.card-title{
+    background-color:#142d4c;
+    width: 100%;
+    text-align: center;
+    color: #fafafa !important;
+}
